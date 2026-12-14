@@ -1,0 +1,52 @@
+# Build files
+.gradle
+.gradle-cache/
+.kotlin
+build
+.android-adb/
+
+# IDE files
+*.iml
+.idea/*
+!.idea/icon.svg
+/captures
+
+# Configuration files
+keystore.properties
+local.properties
+
+# macOS specific files
+.DS_Store
+
+# Local model files
+decoder.tflite
+encoder.tflite
+embeddings.bin
+data/src/main/assets/panel_detector/model.tflite
+
+# Native/C++ build artifacts
+**/.cxx/
+**/obj/
+**/cmake-build-*/
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.lib
+*.pch
+
+# Personal configuration, books and build artifacts
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+*.epub
+*.cbz
+*.cbr
+*.log
+.env
+.env.*
+google-services.json
+__pycache__/
