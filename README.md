@@ -2,6 +2,10 @@
 
 # 格子漫画 · Gezi Manga
 
+**[下载 R26 正式版 APK（ARM64）](https://github.com/huacao59109/gezi-manga/releases/download/r26/gezi-manga-r26-arm64-v8a.apk)**　·　[版本说明与校验值](https://github.com/huacao59109/gezi-manga/releases/tag/r26)
+
+适用于 Android 8.0 及以上的 ARM64 手机。正式版使用独立包名和签名，可与早期测试版共存。从测试版迁移时，请先备份书库，再在正式版恢复。
+
 在手机上逐格读漫画。开启「每页显示一个分镜」后，一次翻页切换一格，阅读器会预载相邻内容。长按音量键可以看回整页，再长按就能回到刚才那一格。
 
 这是基于 [Yomihon v0.4.3](https://github.com/yomihon/yomihon/tree/v0.4.3) 和 [Mihon](https://github.com/mihonapp/mihon) 的独立 Android 项目，与上游团队没有隶属关系。仓库不提供漫画内容。
