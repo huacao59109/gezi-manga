@@ -20,9 +20,13 @@
 ./gradlew :app:testDebugUnitTest :data:testDebugUnitTest
 ```
 
-Windows 使用 `.\gradlew.bat`。Debug 包名为 `app.yomihon.dev`。安装后可用自己的本地漫画验证单格阅读、跨页预载、长按切换和转屏。验证分格时可在断网状态下打开之前没有读过的本地章节。
+Windows 使用 `.\gradlew.bat`。Debug 包名为 `io.github.huacao59109.gezimanga.dev`。安装后可用自己的本地漫画验证单格阅读、跨页预载、长按切换和转屏。验证分格时可在断网状态下打开之前没有读过的本地章节。
 
 公开源码没有附带签名密钥、Firebase 配置或上游服务的 OAuth 凭据。默认构建无需启用遥测。要调试书目追踪登录，请使用自己的应用注册信息，在 `app/src/main/java/eu/kanade/tachiyomi/data/track/` 对应服务的 `*Api.kt` 中本地配置所需的 `CLIENT_ID`、`CLIENT_SECRET` 或 `CLIENT_REFERENCE`。请勿提交个人凭据。
+
+## 正式构建
+
+准备好模型后运行 `./gradlew :app:assembleRelease`。正式版使用包名 `io.github.huacao59109.gezimanga`，关闭调试和性能分析，开启 R8 与资源压缩。输出位于 `app/build/outputs/apk/release/`。使用 Android SDK Build Tools 的 apksigner 和自己的发布密钥进行签名，再执行 `apksigner verify --verbose` 验证。请为后续更新妥善备份密钥。
 
 ## 提交改动
 

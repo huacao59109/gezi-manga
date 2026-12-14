@@ -30,7 +30,7 @@ android {
     namespace = "eu.kanade.tachiyomi"
 
     defaultConfig {
-        applicationId = "app.yomihon"
+        applicationId = "io.github.huacao59109.gezimanga"
 
         versionCode = 53
         versionName = "0.4.3-panel.26"
@@ -81,9 +81,10 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
 
-            signingConfig = debug.signingConfig
+            // Sign the optimized APK with the project release key after assembly.
+            isDebuggable = false
 
-            isProfileable = true
+            isProfileable = false
 
             proguardFiles("proguard-android-optimize.txt", "proguard-rules.pro")
 
