@@ -46,6 +46,7 @@ import eu.kanade.presentation.more.settings.Preference
 import eu.kanade.presentation.more.settings.screen.data.CreateBackupScreen
 import eu.kanade.presentation.more.settings.screen.data.RestoreBackupScreen
 import eu.kanade.presentation.more.settings.screen.data.StorageInfo
+import eu.kanade.presentation.more.settings.screen.data.rememberDefaultStorageAction
 import eu.kanade.presentation.more.settings.widget.BasePreferenceWidget
 import eu.kanade.presentation.more.settings.widget.PrefsHorizontalPadding
 import eu.kanade.presentation.util.relativeTimeSpanString
@@ -103,6 +104,10 @@ object SettingsDataScreen : SearchableSettings {
 
         return listOf(
             getStorageLocationPref(storagePreferences = storagePreferences),
+            Preference.PreferenceItem.TextPreference(
+                title = stringResource(MR.strings.use_default_storage),
+                onClick = rememberDefaultStorageAction(storagePreferences.baseStorageDirectory),
+            ),
             Preference.PreferenceItem.InfoPreference(stringResource(MR.strings.pref_storage_location_info)),
 
             getBackupAndRestoreGroup(backupPreferences = backupPreferences),
@@ -174,7 +179,9 @@ object SettingsDataScreen : SearchableSettings {
                 try {
                     pickStorageLocation.launch(null)
                 } catch (e: ActivityNotFoundException) {
-                    context.toast(MR.strings.file_picker_error)
+                    context.toast(MR.strings.storage_picker_unavailable)
+                } catch (_: SecurityException) {
+                    context.toast(MR.strings.storage_picker_unavailable)
                 }
             },
         )

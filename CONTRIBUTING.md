@@ -26,7 +26,7 @@ Windows 使用 `.\gradlew.bat`。Debug 包名为 `io.github.huacao59109.gezimang
 
 ## 正式构建
 
-准备好模型后运行 `./gradlew :app:assembleRelease`。正式版使用包名 `io.github.huacao59109.gezimanga`，关闭调试和性能分析，开启 R8 与资源压缩。输出位于 `app/build/outputs/apk/release/`。使用 Android SDK Build Tools 的 apksigner 和自己的发布密钥进行签名，再执行 `apksigner verify --verbose` 验证。请为后续更新妥善备份密钥。
+准备好模型后运行 `./gradlew :app:assembleRelease`。正式版使用包名 `io.github.huacao59109.gezimanga`，关闭调试和性能分析，开启 R8 与资源压缩。输出位于 `app/build/outputs/apk/release/`。使用 Android SDK Build Tools 的 apksigner 和自己的发布密钥进行签名（R26 兼容版启用 V1、V2 和 V3），再执行 `apksigner verify --verbose` 验证。请为后续更新妥善备份密钥。
 
 ## 提交改动
 

@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -18,6 +19,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
 import eu.kanade.presentation.more.settings.screen.SettingsDataScreen
+import eu.kanade.presentation.more.settings.screen.data.rememberDefaultStorageAction
 import eu.kanade.tachiyomi.util.system.toast
 import kotlinx.coroutines.flow.collectLatest
 import tachiyomi.domain.storage.service.StoragePreferences
@@ -62,11 +64,20 @@ internal class StorageStep : OnboardingStep {
                     try {
                         pickStorageLocation.launch(null)
                     } catch (e: ActivityNotFoundException) {
-                        context.toast(MR.strings.file_picker_error)
+                        context.toast(MR.strings.storage_picker_unavailable)
+                    } catch (_: SecurityException) {
+                        context.toast(MR.strings.storage_picker_unavailable)
                     }
                 },
             ) {
                 Text(stringResource(MR.strings.onboarding_storage_action_select))
+            }
+
+            OutlinedButton(
+                modifier = Modifier.fillMaxWidth(),
+                onClick = rememberDefaultStorageAction(storagePref),
+            ) {
+                Text(stringResource(MR.strings.use_default_storage))
             }
 
             HorizontalDivider(

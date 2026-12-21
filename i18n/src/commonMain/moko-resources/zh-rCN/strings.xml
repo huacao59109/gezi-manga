@@ -762,6 +762,12 @@
     <string name="onboarding_storage_help_info">如果你是从旧版更新而来，可以查看存储指南了解详情。</string>
     <string name="onboarding_storage_help_action">存储指南</string>
     <string name="pref_storage_location">存储位置</string>
+    <string name="use_default_storage">使用默认存储目录</string>
+    <string name="storage_picker_unavailable">系统没有可用的文件夹选择器，请点「使用默认存储目录」。</string>
+    <string name="default_storage_info">下载和自动备份将保存在这里。本地漫画请放入 local 子目录。</string>
+    <string name="default_storage_uninstall_warning">这是应用专属目录。卸载格子漫画时，里面的下载、漫画和备份也会被删除。</string>
+    <string name="default_storage_switch_notice">切换目录不会自动搬迁已有文件。</string>
+    <string name="default_storage_unavailable">找不到可写目录，请检查剩余空间或选择其他文件夹。</string>
     <string name="onboarding_storage_action_select">选择文件夹</string>
     <string name="onboarding_storage_info">选择一个文件夹供 %1$s 存放下载章节、备份文件等。
 \n

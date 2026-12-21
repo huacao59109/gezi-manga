@@ -194,6 +194,12 @@
     <string name="onboarding_action_finish">Get started</string>
     <string name="onboarding_action_skip">Skip</string>
     <string name="onboarding_storage_info">Select a folder where %1$s will store chapter downloads, backups, and more.\n\nA dedicated folder is recommended.\n\nSelected folder: %2$s</string>
+    <string name="use_default_storage">Use default storage folder</string>
+    <string name="storage_picker_unavailable">No system folder picker is available. Choose “Use default storage folder” to continue.</string>
+    <string name="default_storage_info">Save downloads and automatic backups here. Put local manga in the local subfolder.</string>
+    <string name="default_storage_uninstall_warning">This folder belongs to the app. Uninstalling the app will also delete its downloads, local manga and backups.</string>
+    <string name="default_storage_switch_notice">Changing folders does not move existing files.</string>
+    <string name="default_storage_unavailable">No writable folder found. Check storage space or select a different folder.</string>
     <string name="onboarding_storage_action_select">Select a folder</string>
     <string name="onboarding_storage_selection_required">A folder must be selected</string>
     <string name="onboarding_storage_help_info">Updating from an older version and not sure what to select? Refer to the storage guide for more information.</string>

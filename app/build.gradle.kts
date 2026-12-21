@@ -32,8 +32,8 @@ android {
     defaultConfig {
         applicationId = "io.github.huacao59109.gezimanga"
 
-        versionCode = 53
-        versionName = "0.4.3-panel.26"
+        versionCode = 54
+        versionName = "0.4.3-panel.26-compat"
 
         buildConfigField("String", "COMMIT_COUNT", "\"${getLatestCommitCount()}\"")
         buildConfigField("String", "COMMIT_SHA", "\"${getLatestCommitSha()}\"")

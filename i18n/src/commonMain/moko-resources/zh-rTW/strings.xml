@@ -734,6 +734,12 @@
     <string name="action_bar_up_description">向上瀏覽</string>
     <string name="pref_storage_location">儲存位置</string>
     <string name="pref_storage_location_info">供自動備份、章節下載和本機來源使用</string>
+    <string name="use_default_storage">使用預設儲存目錄</string>
+    <string name="storage_picker_unavailable">系統沒有可用的資料夾選擇器，請點「使用預設儲存目錄」。</string>
+    <string name="default_storage_info">下載與自動備份會儲存在這裡。本機漫畫請放入 local 子目錄。</string>
+    <string name="default_storage_uninstall_warning">這是應用程式專屬目錄。解除安裝時，裡面的下載、漫畫和備份也會被刪除。</string>
+    <string name="default_storage_switch_notice">切換目錄不會自動搬移現有檔案。</string>
+    <string name="default_storage_unavailable">找不到可寫入的目錄，請檢查剩餘空間或選擇其他資料夾。</string>
     <string name="onboarding_storage_action_select">選擇資料夾</string>
     <string name="pref_onboarding_guide">新手上路精靈</string>
     <string name="onboarding_guides_new_user">初探 %s？我們建議你查看入門指南</string>

@@ -64,6 +64,6 @@ class StorageManager(
     }
 }
 
-private const val AUTOMATIC_BACKUPS_PATH = "autobackup"
-private const val DOWNLOADS_PATH = "downloads"
-private const val LOCAL_SOURCE_PATH = "local"
+internal const val AUTOMATIC_BACKUPS_PATH = "autobackup"
+internal const val DOWNLOADS_PATH = "downloads"
+internal const val LOCAL_SOURCE_PATH = "local"
